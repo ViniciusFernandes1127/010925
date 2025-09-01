@@ -1,0 +1,10 @@
+def função_exemplo (valor):
+    match valor
+case 1:
+   print(" valor e´1")
+case 2:
+   print ("valor e 2")
+case 3
+   print (" valor e 3")
+case_: # o undercase (_) serve com um  caso padrão (default)
+   print (" o valor não é 1,2 ou 3")
